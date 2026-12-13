@@ -12,7 +12,7 @@
 *Turning raw data into meaningful insights.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shreesun580)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreesun580/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shree-vathy-2796372a5/)
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1000&color=36A5F5&center=true&vCenter=true&width=600&lines=Exploring+the+World+of+Data;Python+%7C+SQL+%7C+Power+BI;Building+Real-World+Analytics+Projects;Learning.+Analyzing.+Growing." />
 
