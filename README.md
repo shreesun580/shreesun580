@@ -1,10 +1,6 @@
 
 <div align="center">
 
-<div align="center">
-<img src="./a_clean_professional_data_analyst_themed_banner_h.png" width="100%" alt="Shree Vathy - Data Analyst"/>
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:102A43,50:176B9A,100:75C9F1&height=220&section=header&text=SHREE%20VATHY&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20DATA%20ANALYST&descAlignY=58&descSize=18" width="100%"/>
 
 # Hello, I'm Shree Vathy 👋
